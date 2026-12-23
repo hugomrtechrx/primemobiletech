@@ -230,6 +230,143 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
 .x{position:absolute;top:18px;right:18px;width:36px;height:36px;border-radius:50%;border:0;background:var(--bg2);font-size:22px;line-height:36px;color:var(--ink2);cursor:pointer}
 .x:hover{background:#e8e8ed}
 
+/* ---------- Quick price (hero) ---------- */
+.quick{max-width:560px;margin:26px auto 0;background:#fff;border-radius:22px;padding:10px;display:flex;gap:10px;box-shadow:0 20px 50px -16px rgba(0,0,0,.5)}
+.quick .select-wrap{flex:1;min-width:0;margin:0}
+.quick select{border-color:transparent;background:var(--bg2);height:54px;padding-top:0;padding-bottom:0}
+.quick .btn{height:54px;padding:0 26px;border-radius:14px;font-weight:600;white-space:nowrap}
+.hero .links{margin-top:18px}
+
+/* ---------- Trust strip ---------- */
+.strip{background:#fff;border-bottom:1px solid var(--line)}
+.strip ul{list-style:none;max-width:1080px;margin:0 auto;padding:26px 22px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.strip strong{display:block;font-size:19px;letter-spacing:-.02em;line-height:1.2}
+.strip span{display:block;color:var(--ink2);font-size:14px;margin-top:4px;line-height:1.35}
+
+/* ---------- Get ready ---------- */
+.how{background:var(--bg2)}
+.ready{padding:110px 0;background:#fff}
+.ready .h-sec,.compare .h-sec,.faq .h-sec{text-align:center}
+.ready .lead,.compare .lead{text-align:center;color:var(--ink2);font-size:21px;margin-top:10px}
+.checks{list-style:none;max-width:760px;margin:48px auto 0}
+.checks li{display:flex;gap:18px;padding:22px 0;border-top:1px solid var(--line)}
+.checks li:first-child{border-top:0}
+.checks svg{width:28px;height:28px;flex:none;fill:none;stroke:var(--blue-btn);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.checks h3{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.3}
+.checks p{color:var(--ink2);font-size:16px;margin-top:3px}
+
+/* ---------- Compare ---------- */
+.compare{padding:110px 0;background:#fff}
+.cmp{width:100%;border-collapse:collapse;margin-top:48px;text-align:left;table-layout:fixed}
+.cmp th,.cmp td{padding:18px 16px;border-top:1px solid var(--line);font-size:16px;line-height:1.35;vertical-align:top}
+.cmp thead th{border-top:0;font-size:19px;font-weight:600;letter-spacing:-.02em}
+.cmp thead td{border-top:0}
+.cmp tbody th{font-weight:600}
+.cmp td{color:var(--ink2)}
+.cmp .us{background:var(--bg2);color:var(--ink);font-weight:600}
+.cmp thead .us{border-radius:18px 18px 0 0;color:var(--blue)}
+.cmp tbody tr:last-child .us{border-radius:0 0 18px 18px}
+
+/* ---------- FAQ ---------- */
+.faq{padding:110px 0;background:var(--bg2)}
+.faq-list{max-width:760px;margin:44px auto 0}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:19px;font-weight:600;letter-spacing:-.02em;line-height:1.3}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:9px;height:9px;flex:none;margin-right:6px;border-right:2px solid var(--ink2);border-bottom:2px solid var(--ink2);transform:rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq details p{color:var(--ink2);padding:0 40px 24px 0}
+
+.pills a{border:1px solid #424245;border-radius:980px;padding:10px 22px;font-size:17px;color:var(--dark-ink)}
+.pills a:hover{background:#fff;color:#000;border-color:#fff;text-decoration:none}
+
+/* ---------- Tap-through quote ---------- */
+.grad{background:linear-gradient(90deg,#7cc0ff,#fff 55%,#9fe0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{padding:96px 0 92px}
+.hero .h-hero{text-shadow:none}
+.hero .sub{max-width:640px;margin:18px auto 0;font-size:clamp(18px,2.2vw,22px);line-height:1.4}
+.hero .links{margin-top:28px}
+.btn.big{font-size:19px;font-weight:600;padding:16px 34px}
+.ticks{list-style:none;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
+.ticks li{background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.22);border-radius:980px;padding:9px 16px;font-size:14px;font-weight:600}
+.ticks li::before{content:"\2713";margin-right:7px}
+.calc{padding:80px 0 100px}
+.calc-head{margin-bottom:36px}
+.wiz-shell{max-width:940px;margin:0 auto;padding:0 22px}
+.wiz{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:0 0 0 12px var(--bg2);padding:36px 40px 42px;scroll-margin-top:76px}
+.track{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);max-width:620px;margin:0 auto}
+.track li{position:relative;text-align:center;padding-top:32px;font-size:13px;font-weight:600;color:var(--ink2)}
+.track li::before{content:"";position:absolute;top:0;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;border:2px solid var(--line);background:#fff;z-index:1}
+.track li+li::after{content:"";position:absolute;top:10px;right:50%;width:100%;height:2px;background:var(--line)}
+.track .done::before{background:var(--blue-btn);border-color:var(--blue-btn)}
+.track .now{color:var(--blue)}
+.track .now::before{border-color:var(--blue-btn);background:var(--blue-btn);box-shadow:inset 0 0 0 3px #fff}
+.track li.done+li::after{background:var(--blue-btn)}
+.wiz-bar{display:flex;align-items:center;gap:14px;min-height:44px;margin-top:20px}
+.back{background:none;border:0;color:var(--blue);font-size:16px;padding:10px 12px 10px 0;cursor:pointer}
+.back::before{content:"\2039";font-size:1.3em;margin-right:5px}
+.back[hidden]{display:none}
+.selling{font-size:21px;letter-spacing:-.02em;line-height:1.2}
+.selling b{color:var(--blue);font-weight:600}
+.opts.cols-4{grid-template-columns:repeat(4,1fr)}
+.opts.cols-4 .opt{padding:12px 10px;min-height:68px}
+.carrier-logo{display:block;margin:0 auto;max-width:110px;max-height:34px;width:auto;height:34px;object-fit:contain}
+.opt .t svg{width:18px;height:18px;margin-right:6px;vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.picked{color:var(--ink2);font-size:15px;margin-left:auto;text-align:right}
+.panel{margin-top:10px}
+.panel h3{font-size:28px;font-weight:700;letter-spacing:-.025em;line-height:1.15;text-align:center;outline:none}
+.panel .hint{color:var(--ink2);font-size:16px;margin-top:6px;text-align:center}
+.panel .hint:empty{display:none}
+.panel .opts{margin-top:26px}
+.search{display:block;width:100%;font:inherit;font-size:17px;color:var(--ink);padding:15px 18px;margin-top:24px;border:1px solid #86868b;border-radius:14px;background:#fff;-webkit-appearance:none;appearance:none}
+.search:focus{outline:none;border-color:var(--blue-btn);box-shadow:0 0 0 4px rgba(0,113,227,.15)}
+.tiles-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.pt{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 12px 18px;cursor:pointer;text-align:center;transition:border-color .15s,box-shadow .15s}
+.pt:hover{border-color:var(--blue-btn);box-shadow:0 0 0 1px var(--blue-btn)}
+.pt svg{display:block;height:104px;width:auto;margin:0 auto 14px}
+.pt b{display:block;font-size:17px;font-weight:600;letter-spacing:-.015em;line-height:1.25}
+.pt img{display:block;height:104px;max-width:100%;object-fit:contain;margin:0 auto 14px}
+.pt.load{font-size:17px;color:var(--blue);font-weight:600}
+.pt.load::after{content:" \203A"}
+.pt small{display:block;color:var(--blue);font-size:14px;margin-top:3px}
+.confirm{margin-top:18px;background:var(--bg2);border-radius:18px;padding:26px 28px 20px;outline:none;scroll-margin:70px 0 20px}
+.confirm h4{font-size:19px;font-weight:600;letter-spacing:-.02em}
+.confirm ul{list-style:none;margin:16px 0 22px;display:grid;gap:12px}
+.confirm li{display:flex;gap:12px;font-size:16px;line-height:1.4}
+.confirm li svg{width:20px;height:20px;flex:none;margin-top:1px;fill:var(--blue-btn)}
+.confirm li path{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.confirm .again{margin:0 0 0 10px}
+.none{text-align:center;color:var(--ink2);margin-top:22px}
+.offer{max-width:480px;margin:18px auto 0;text-align:center}
+.offer .lbl{font-size:15px;color:var(--ink2);font-weight:600}
+.offer .amt{font-size:clamp(68px,12vw,92px);font-weight:700;letter-spacing:-.045em;line-height:1;margin-top:18px;font-variant-numeric:tabular-nums}
+.offer .amt.muted{color:var(--ink3)}
+.offer .model-name{font-size:26px;font-weight:700;letter-spacing:-.025em;margin-top:6px;outline:none}
+.offer .specs,.offer .amt-sub{color:var(--ink2);font-size:15px;margin-top:6px}
+.offer .amt-sub{margin-top:12px}
+.offer .bonus{display:none;margin-top:8px;font-size:14px;font-weight:600;color:#1a7f37}
+.offer .bonus.show{display:block}
+.again{background:none;border:0;color:var(--blue);font-size:16px;cursor:pointer;margin-top:16px;padding:10px}
+.again:hover,.back:hover{text-decoration:underline}
+
+/* ---------- Cards ---------- */
+.steps{grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.steps li{background:#fff;border-radius:var(--radius-lg);padding:32px 30px 34px}
+.buy{padding:110px 0;background:#fff}
+.buy .h-sec,.buy .lead{text-align:center}
+.buy .lead{color:var(--ink2);font-size:21px;margin-top:10px}
+.buy-grid{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
+.buy-grid li{background:var(--bg2);border-radius:20px;padding:26px 22px}
+.buy-grid h3{font-size:19px;font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.buy-grid p{color:var(--ink2);font-size:15px;margin-top:6px}
+.must{margin-top:18px;border:1px solid var(--line);border-radius:20px;padding:20px 24px;color:var(--ink2);font-size:16px}
+.must strong{color:var(--ink)}
+.ready{background:var(--bg2)}
+.why{background:#fff}.why .card{background:var(--bg2);min-height:0}
+.compare{background:var(--bg2)}
+.cmp .us,.cmp thead .us{background:#fff}
+
 /* ---------- Responsive ---------- */
 @media (max-width:1000px){
   .calc-grid{grid-template-columns:1fr;gap:20px}
@@ -244,14 +381,14 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
   .mobile-menu a.blue{color:var(--blue-btn)}
   .tiles{grid-template-columns:1fr;padding:12px 0;gap:12px}
   .feat{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr;gap:44px 28px}
+  .steps{grid-template-columns:1fr;gap:14px}
+  .buy-grid{grid-template-columns:1fr 1fr}
   .foot-cols{grid-template-columns:1fr 1fr}
   .chip.c1{left:12px;top:40px}
   .chip.c2{left:auto;right:12px;top:auto;bottom:110px}
 }
 @media (max-width:560px){
   body{font-size:16px}
-  .hero{padding-top:44px}
   .stage{height:390px;margin-top:36px}
   .device{width:220px;height:370px;border-radius:40px 40px 0 0}
   .screen{border-radius:31px 31px 0 0}
@@ -261,13 +398,32 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
   .opts.cols-3{grid-template-columns:1fr 1fr}
   .summary{padding:28px 22px 24px;border-radius:22px}
   .summary .amt{font-size:54px}
-  .calc,.why,.how,.areas,.contact{padding:80px 0}
-  .steps{grid-template-columns:1fr}
+  .calc,.why,.how,.areas,.contact,.ready,.compare,.faq,.buy{padding:72px 0}
+  .hero{padding:64px 0 60px}
+  .wiz-shell{padding:0 16px}
+  .wiz{padding:24px 16px 28px;border-radius:22px;box-shadow:0 0 0 8px var(--bg2)}
+  .panel h3{font-size:24px}
+  .opts.cols-4{grid-template-columns:1fr 1fr;gap:10px}
+  .opts.cols-4 .opt{padding:10px 8px;min-height:58px}
+  .selling{font-size:18px}
+  .confirm{padding:22px 18px 14px}
+  .confirm .btn{width:100%}
+  .confirm .again{display:block;margin:6px auto 0}
+  .tiles-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .pt{padding:16px 8px 14px}
+  .pt svg,.pt img{height:84px}
+  .buy-grid li{padding:20px 16px}
+  .wiz .opts.cols-2:not(#colorOpts){grid-template-columns:1fr;gap:10px}
+  .quick{flex-direction:column}
+  .quick .select-wrap{flex:none}
+  .cmp th,.cmp td{padding:14px 9px;font-size:14px;letter-spacing:-.01em}
+  .cmp thead th{font-size:15px}
   .modal-box{padding:40px 22px 36px}
   .fab span{display:none}
   .fab{padding:14px}
 }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which phones do you buy?", "acceptedAnswer": {"@type": "Answer", "text": "iPhone 13 and newer, including Pro, Pro Max, Plus, mini, Air and Duo models."}}, {"@type": "Question", "name": "Do you buy cracked or broken iPhones?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose Poor in the price tool for a cracked or damaged phone. We confirm the final offer when we see it."}}, {"@type": "Question", "name": "Can I sell a phone I'm still paying off?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We buy financed and carrier-locked phones. Selling the phone doesn't clear your balance, so you'd still owe your carrier what's left."}}, {"@type": "Question", "name": "Is the online price what I'll get?", "acceptedAnswer": {"@type": "Answer", "text": "It's an estimate. If the phone matches what you told us and passes the lock, IMEI and battery checks, the offer should match. We confirm it in person before you decide."}}, {"@type": "Question", "name": "How do I get paid?", "acceptedAnswer": {"@type": "Answer", "text": "Cash, Venmo or Zelle, at the meetup, as soon as we agree."}}, {"@type": "Question", "name": "Where do we meet?", "acceptedAnswer": {"@type": "Answer", "text": "At a public place in Montgomery, Troy, Prattville, Millbrook, Wetumpka, Pike Road or Auburn. We don't come to homes. Somewhere else? Text us and we'll see what we can do."}}, {"@type": "Question", "name": "What can't you buy?", "acceptedAnswer": {"@type": "Answer", "text": "Phones reported lost or stolen, and phones with an iCloud or activation lock that can't be removed."}}]}</script>
 </head>
 <body>
 
@@ -279,6 +435,7 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
       <li><a href="#why">Why Us</a></li>
       <li><a href="#how">How It Works</a></li>
       <li><a href="#areas">Service Area</a></li>
+      <li><a href="#faq">FAQ</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <a class="nav-cta" href="#price">Sell now</a>
@@ -289,6 +446,7 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
     <a href="#why">Why Us</a>
     <a href="#how">How It Works</a>
     <a href="#areas">Service Area</a>
+    <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
     <a class="blue" href="tel:+13342034233">(334) 203-4233</a>
   </div>
@@ -303,128 +461,66 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
   </video>
   <div class="wrap">
     <p class="eyebrow"><span class="nw">Montgomery&nbsp;·</span> <span class="nw">Troy&nbsp;·</span> <span class="nw">Prattville&nbsp;·</span> <span class="nw">Wetumpka&nbsp;·</span> <span class="nw">Pike Road&nbsp;·</span> <span class="nw">Millbrook</span></p>
-    <h1 class="h-hero">Sell your iPhone.</h1>
-    <p class="sub">Instant price. Local meetup. Paid on the spot.</p>
-    <div class="links">
-      <a class="btn" href="#price">Get your price</a>
-      <a class="more" href="#how">See how it works</a>
-    </div>
-  </div>
-  <div class="stage" aria-hidden="true">
-    <div class="chip c1"><span class="dot"></span>Paid today<strong>Cash · Venmo · Zelle</strong></div>
-    <div class="device">
-      <div class="screen">
-        <div class="island"></div>
-        <div class="offer-label">Get up to</div>
-        <div class="offer-amt" id="heroAmt">$0</div>
-        <div class="offer-model" id="heroModel">iPhone</div>
-        <div class="offer-pill">Get your price</div>
-      </div>
-    </div>
-    <div class="chip c2">Cracked, financed, locked<strong>We still buy it.</strong></div>
-  </div>
-</section>
-
-<!-- Newest model promo -->
-<section class="promo">
-  <div class="wrap reveal">
-    <h2 class="h-sec">iPhone Duo.</h2>
-    <p class="sub">Now buying. Competitive offers, paid on the spot.</p>
-    <p class="price-line">Up to <span data-upto="iPhone Duo">$0</span></p>
-    <div class="links">
-      <a class="btn" href="#price" data-pick="iPhone Duo">Get your price</a>
-      <a class="more" href="#how">How it works</a>
-    </div>
-  </div>
-  <div class="duo" aria-hidden="true">
-    <div class="slab"><div class="lens"></div></div>
-    <div class="slab"><div class="lens"></div></div>
-  </div>
-</section>
-
-<!-- Tiles -->
-<section class="tiles" aria-label="Featured">
-  <div class="tile light reveal">
-    <h3>iPhone 18 Pro Max</h3>
-    <p class="tile-sub">Our highest offers for the largest models.</p>
-    <p class="upto">Up to <span data-upto="iPhone 18 Pro Max">$0</span></p>
-    <div class="links"><a class="btn" href="#price" data-pick="iPhone 18 Pro Max">Get price</a></div>
-    <div class="art" aria-hidden="true"><div class="ph orange"></div></div>
-  </div>
-  <div class="tile dark reveal">
-    <h3>iPhone 17 Pro</h3>
-    <p class="tile-sub">Strong offers for last year's Pro.</p>
-    <p class="upto">Up to <span data-upto="iPhone 17 Pro">$0</span></p>
-    <div class="links"><a class="btn" href="#price" data-pick="iPhone 17 Pro">Get price</a></div>
-    <div class="art" aria-hidden="true"><div class="ph"></div></div>
-  </div>
-  <div class="tile dark reveal">
-    <h3>Cracked screen?</h3>
-    <p class="tile-sub">Broken still pays. Every iPhone 13 and newer has value.</p>
-    <div class="links"><a class="more" href="#price" data-cond="poor">Price a damaged phone</a></div>
-    <div class="art" aria-hidden="true">
-      <div class="ph"></div>
-      <svg class="crack" viewBox="0 0 150 190" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="1.4" stroke-linecap="round"><path d="M92 60 L70 82 L84 98 L58 128 L66 140 L40 172"/><path d="M70 82 L44 76 L28 90"/><path d="M84 98 L112 112 L122 140"/><path d="M58 128 L32 126"/><path d="M92 60 L104 34 L98 18"/><path d="M92 60 L120 66"/></svg>
-    </div>
-  </div>
-  <div class="tile light reveal">
-    <h3>Still paying it off?</h3>
-    <p class="tile-sub">Financed and carrier-locked phones welcome.</p>
-    <div class="links"><a class="more" href="#price">Check your price</a></div>
-    <div class="art" aria-hidden="true">
-      <div class="ph blue"></div>
-      <div class="tag"><small>Locked · Good</small><span data-sample>$0</span></div>
-    </div>
+    <h1 class="h-hero">Sell your iPhone.<br><span class="grad">Get paid today.</span></h1>
+    <p class="sub">Get a price in under a minute. Meet us at a public spot nearby. Leave with your money.</p>
+    <div class="links"><a class="btn big" href="#price">Get your price</a></div>
+    <ul class="ticks"><li>Instant online price</li><li>Cash, Venmo or Zelle</li><li>Cracked or financed OK</li></ul>
   </div>
 </section>
 
 <!-- Calculator -->
 <section class="calc" id="price">
   <div class="calc-head wrap reveal">
-    <h2 class="h-sec">Get your price.</h2>
-    <p>A few quick choices. Your offer updates as you go.</p>
+    <h2 class="h-sec">What's your iPhone worth?</h2>
+    <p>Tap through a few quick questions to see your price.</p>
   </div>
-
-  <div class="calc-grid">
-    <div class="steps-col">
-      <div class="step">
-        <h3>Model. <span>Which iPhone do you have?</span></h3>
-        <div class="select-wrap">
-          <select id="model" aria-label="iPhone model">
-            <option value="">Choose your model</option>
-          </select>
-        </div>
+  <div class="wiz-shell">
+    <div class="wiz" id="wiz">
+      <ol class="track" id="track"><li>Phone</li><li>Details</li><li>Condition</li><li>Your price</li></ol>
+      <div class="wiz-bar"><button type="button" class="back" id="back">Back</button><p class="selling" id="selling"></p><div class="picked" id="picked"></div></div>
+      <div class="panel" data-panel="model" hidden>
+        <h3 tabindex="-1">Which iPhone do you have?</h3>
+        <p class="hint">Not sure? Look in Settings › General › About.</p>
+        <input class="search" id="search" type="search" placeholder="Search, like 15 Pro Max" aria-label="Search iPhone models" autocomplete="off">
+        <div class="tiles-grid" id="modelTiles"></div>
+        <p class="none" id="noMatch" hidden>No match. We buy iPhone 13 and newer.</p>
+        <p class="none">Can't find yours? <a href="sms:+13342034233">Text us for a custom offer</a></p>
       </div>
-
-      <div class="step locked-step" id="stepStorage">
-        <h3>Storage. <span>How much space?</span></h3>
+      <div class="panel" data-panel="storage" hidden>
+        <h3 tabindex="-1">How much storage?</h3>
         <p class="hint">Find it in Settings › General › About.</p>
         <div class="opts cols-3" id="storageOpts" role="group" aria-label="Storage"></div>
       </div>
-
-      <div class="step locked-step" id="stepColor" hidden>
-        <h3>Color. <span>Burgundy pays more.</span></h3>
+      <div class="panel" data-panel="color" hidden>
+        <h3 tabindex="-1">What color is it?</h3>
+        <p class="hint">Burgundy pays more.</p>
         <div class="opts cols-2" id="colorOpts" role="group" aria-label="Color">
           <button type="button" class="opt center" data-v="burgundy"><span class="t">Burgundy</span><span class="d" id="colorBonusTxt">+$40</span></button>
           <button type="button" class="opt center" data-v="other"><span class="t">Any other color</span></button>
         </div>
       </div>
-
-      <div class="step locked-step" id="stepCarrier">
-        <h3>Carrier. <span>Is it unlocked?</span></h3>
-        <div class="opts cols-3" id="carrierOpts" role="group" aria-label="Carrier">
-          <button type="button" class="opt center" data-v="unlocked"><span class="t">Unlocked</span></button>
+      <div class="panel" data-panel="carrier" hidden>
+        <h3 tabindex="-1">Which carrier is it locked to?</h3>
+        <p class="hint">Still making payments? Pick your carrier.</p>
+        <div class="opts cols-4" id="carrierOpts" role="group" aria-label="Carrier">
+          <button type="button" class="opt center" data-v="unlocked"><span class="t"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="9" width="12" height="8.5" rx="2"/><path d="M7 9V6a3 3 0 0 1 5.8-1.1"/></svg>Unlocked</span></button>
+          <button type="button" class="opt center" data-v="verizon"><span class="t">Verizon</span></button>
           <button type="button" class="opt center" data-v="att"><span class="t">AT&amp;T</span></button>
           <button type="button" class="opt center" data-v="tmobile"><span class="t">T-Mobile</span></button>
-          <button type="button" class="opt center" data-v="verizon"><span class="t">Verizon</span></button>
           <button type="button" class="opt center" data-v="spectrum"><span class="t">Spectrum</span></button>
+          <button type="button" class="opt center" data-v="xfinity"><span class="t">Xfinity</span></button>
+          <button type="button" class="opt center" data-v="boost"><span class="t">Boost</span></button>
+          <button type="button" class="opt center" data-v="cricket"><span class="t">Cricket</span></button>
+          <button type="button" class="opt center" data-v="tracfone"><span class="t">Tracfone</span></button>
+          <button type="button" class="opt center" data-v="straighttalk"><span class="t">Straight Talk</span></button>
+          <button type="button" class="opt center" data-v="metro"><span class="t">Metro</span></button>
           <button type="button" class="opt center" data-v="other"><span class="t">Other / Not sure</span></button>
         </div>
       </div>
-
-      <div class="step locked-step" id="stepCondition">
-        <h3>Condition. <span>Be honest. We'll check.</span></h3>
-        <div class="opts" id="condOpts" role="group" aria-label="Condition">
+      <div class="panel" data-panel="cond" hidden>
+        <h3 tabindex="-1">What shape is it in?</h3>
+        <p class="hint">Be honest. We'll check when we meet.</p>
+        <div class="opts cols-2" id="condOpts" role="group" aria-label="Condition">
           <button type="button" class="opt" data-v="new_in_box"><span class="t">New in Box</span><span class="d">Factory sealed and never activated.</span></button>
           <button type="button" class="opt" data-v="new_open"><span class="t">Open Box</span><span class="d">Opened but unused. Original box, all accessories and factory screen film included. 0 charge cycles.</span></button>
           <button type="button" class="opt" data-v="flawless"><span class="t">Flawless</span><span class="d">Like new. No scratches.</span></button>
@@ -432,18 +528,32 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
           <button type="button" class="opt" data-v="fair"><span class="t">Fair</span><span class="d">Visible scratches or dents. Works fine.</span></button>
           <button type="button" class="opt" data-v="poor"><span class="t">Poor</span><span class="d">Cracked screen or damaged.</span></button>
         </div>
-        <p class="note" id="openNote"><strong>Open Box requirements:</strong> the device must include its original packaging, all included accessories and the factory screen film, with a battery cycle count of 0 and no signs of use. Devices that do not meet these requirements will be quoted according to their actual condition at inspection.</p>
-        <p class="note" id="nibNote"><strong>New in Box requirements:</strong> the device must be factory sealed and never activated. We verify activation status through the IMEI and confirm a battery cycle count of 0 at inspection. Devices that do not meet these requirements will be quoted according to their actual condition.</p>
+        <div class="confirm" id="flawlessBox" tabindex="-1" hidden>
+          <h4>Flawless means <b>all</b> of these are true:</h4>
+          <ul>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.8 10.4l2.8 2.8 5.6-6"/></svg>Looks brand new, with no signs of use</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.8 10.4l2.8 2.8 5.6-6"/></svg>No scratches, scuffs, nicks or dents anywhere</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.8 10.4l2.8 2.8 5.6-6"/></svg>No cracks or chips in the front or back glass</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.8 10.4l2.8 2.8 5.6-6"/></svg>Everything works the way it should</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.8 10.4l2.8 2.8 5.6-6"/></svg>Screen has no spots, marks or burn-in</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.8 10.4l2.8 2.8 5.6-6"/></svg>No stains, fading or marks from a case</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.8 10.4l2.8 2.8 5.6-6"/></svg>All parts are original Apple parts, including the screen and battery</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.8 10.4l2.8 2.8 5.6-6"/></svg>Battery health is 90% or higher, with no Service message in Settings</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.8 10.4l2.8 2.8 5.6-6"/></svg>No iCloud lock, and not blacklisted or reported lost or stolen. Financed and carrier-locked phones are OK.</li>
+          </ul>
+          <button type="button" class="btn" id="flawlessYes">Yes, see my price</button>
+          <button type="button" class="again" id="flawlessNo">Not quite? Choose Good</button>
+        </div>
       </div>
-    </div>
-
-    <aside class="summary" aria-live="polite">
-      <div class="lbl">Your estimate</div>
-      <div class="model-name" id="sumModel">Choose a model</div>
+      <div class="panel offer" data-panel="offer" hidden aria-live="polite">
+      <div class="lbl">Your estimated price</div>
+      <div class="model-name" tabindex="-1" id="sumModel">Choose a model</div>
       <div class="specs" id="sumSpecs">&nbsp;</div>
       <div class="amt muted" id="sumAmt">$—</div>
       <div class="amt-sub" id="sumSub">Pick all the options to see your offer.</div>
       <div class="bonus" id="sumBonus"></div>
+<p class="note" id="openNote"><strong>Open Box requirements:</strong> the device must include its original packaging, all included accessories and the factory screen film, with a battery cycle count of 0 and no signs of use. Devices that do not meet these requirements will be quoted according to their actual condition at inspection.</p>
+        <p class="note" id="nibNote"><strong>New in Box requirements:</strong> the device must be factory sealed and never activated. We verify activation status through the IMEI and confirm a battery cycle count of 0 at inspection. Devices that do not meet these requirements will be quoted according to their actual condition.</p>
       <div class="cta-row">
         <a class="primary" id="ctaText" href="sms:+13342034233">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg>
@@ -459,7 +569,51 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
         </a>
       </div>
       <p class="fine">Estimate only. Final offer depends on carrier lock, iCloud status, IMEI/blacklist status, battery health and an in-person inspection.</p>
-    </aside>
+    
+        <button type="button" class="again" id="again">Price another phone</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How -->
+<section class="how" id="how">
+  <h2 class="h-sec reveal">How it works.</h2>
+  <p class="lead reveal">Three steps, start to finish.</p>
+  <ol class="steps">
+    <li class="reveal"><h3>Get your price.</h3><p>Answer a few questions above and see your estimate right away.</p></li>
+    <li class="reveal"><h3>Meet us nearby.</h3><p>Text the offer to <a href="sms:+13342034233">(334) 203-4233</a> and pick a public spot. We check the phone with you there.</p></li>
+    <li class="reveal"><h3>Get paid.</h3><p>Say yes to the final offer and get cash, Venmo or Zelle on the spot.</p></li>
+  </ol>
+</section>
+
+<!-- What we buy -->
+<section class="buy" id="buy">
+  <div class="wrap">
+    <h2 class="h-sec reveal">What we buy.</h2>
+    <p class="lead reveal">Any iPhone 13 or newer, even with problems.</p>
+    <ul class="buy-grid reveal">
+      <li><h3>Working phones</h3><p>iPhone 13 through 18, plus Air and Duo.</p></li>
+      <li><h3>Cracked or broken</h3><p>Damaged screens and backs still pay.</p></li>
+      <li><h3>Still financed</h3><p>You can sell before it's paid off.</p></li>
+      <li><h3>Carrier-locked</h3><p>AT&amp;T, T-Mobile, Verizon and more.</p></li>
+    </ul>
+    <p class="must reveal"><strong>What we can't buy:</strong> phones reported lost or stolen, or phones with an iCloud or activation lock that can't be removed.</p>
+  </div>
+</section>
+
+<!-- Get ready -->
+<section class="ready" id="ready">
+  <div class="wrap">
+    <h2 class="h-sec reveal">Before we meet.</h2>
+    <p class="lead reveal">Do these first and the meetup goes faster.</p>
+    <ul class="checks">
+      <li class="reveal"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5"/><path d="M9 14.5l3.5 3.5L19 11"/></svg><div><h3>Back it up.</h3><p>Use iCloud or a computer, so your photos and messages move to your next phone.</p></div></li>
+      <li class="reveal"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5"/><path d="M9 14.5l3.5 3.5L19 11"/></svg><div><h3>Sign out of iCloud.</h3><p>Go to Settings, tap your name, then Sign Out. This turns off Find My. We can't buy a phone that's still locked to an account.</p></div></li>
+      <li class="reveal"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5"/><path d="M9 14.5l3.5 3.5L19 11"/></svg><div><h3>Take out your SIM.</h3><p>If you use an eSIM, move it to your new phone first.</p></div></li>
+      <li class="reveal"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5"/><path d="M9 14.5l3.5 3.5L19 11"/></svg><div><h3>Charge it.</h3><p>We need to turn the phone on to check it.</p></div></li>
+      <li class="reveal"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5"/><path d="M9 14.5l3.5 3.5L19 11"/></svg><div><h3>Erase it when you're ready to sell.</h3><p>Settings › General › Transfer or Reset iPhone › Erase All Content and Settings.</p></div></li>
+    </ul>
   </div>
 </section>
 
@@ -467,21 +621,6 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
 <section class="why" id="why">
   <h2 class="h-sec reveal">Why sell to us.</h2>
   <div class="feat">
-    <div class="card reveal">
-      <svg viewBox="0 0 40 40"><rect x="4" y="10" width="32" height="20" rx="3"/><circle cx="20" cy="20" r="4.5"/><path d="M9 15v10M31 15v10"/></svg>
-      <h3>Paid on the spot.</h3>
-      <p>Cash, Venmo or Zelle the moment we agree. No checks. No mail-in. No waiting.</p>
-    </div>
-    <div class="card reveal">
-      <svg viewBox="0 0 40 40"><path d="M20 36s11-10.2 11-19a11 11 0 0 0-22 0c0 8.8 11 19 11 19z"/><circle cx="20" cy="17" r="4"/></svg>
-      <h3>Public meetups only.</h3>
-      <p>We meet at safe, well-known public spots in Montgomery, Troy and nearby. Never at your home.</p>
-    </div>
-    <div class="card reveal">
-      <svg viewBox="0 0 40 40"><rect x="11" y="4" width="18" height="32" rx="4"/><path d="M17 15l4 4-3 3 4 5"/></svg>
-      <h3>Any condition.</h3>
-      <p>Cracked, scratched, financed or carrier-locked. iPhone 13 and newer all have value.</p>
-    </div>
     <div class="card reveal">
       <svg viewBox="0 0 40 40"><path d="M20 4l13 5v9c0 8.5-5.6 15.4-13 18-7.4-2.6-13-9.5-13-18V9z"/><path d="M14 20l4.5 4.5L27 16"/></svg>
       <h3>Your data, gone.</h3>
@@ -500,27 +639,48 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
   </div>
 </section>
 
-<!-- How -->
-<section class="how" id="how">
-  <h2 class="h-sec reveal">How it works.</h2>
-  <p class="lead reveal">Four steps. No surprises.</p>
-  <ol class="steps">
-    <li class="reveal"><h3>Get your price.</h3><p>Use the calculator above for an instant estimate.</p></li>
-    <li class="reveal"><h3>Reach out.</h3><p>Call or text <a href="tel:+13342034233">(334) 203-4233</a>, or message us on <a href="https://www.facebook.com/profile.php?id=61589155535331" target="_blank" rel="noopener">Facebook</a>.</p></li>
-    <li class="reveal"><h3>Meet and inspect.</h3><p>We check the phone together at a public spot and confirm your final offer.</p></li>
-    <li class="reveal"><h3>Get paid.</h3><p>Accept and get paid right there by cash, Venmo or Zelle.</p></li>
-  </ol>
+<!-- Compare -->
+<section class="compare" id="compare">
+  <div class="wrap">
+    <h2 class="h-sec reveal">A person, not a machine.</h2>
+    <p class="lead reveal">How selling to us compares.</p>
+    <table class="cmp reveal">
+      <thead><tr><td></td><th scope="col" class="us">Prime Mobile Tech</th><th scope="col">Kiosk</th><th scope="col">Mail-in</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Who checks it</th><td class="us">A person, with you there</td><td>A machine</td><td>Someone you never meet</td></tr>
+        <tr><th scope="row">When you're paid</th><td class="us">On the spot</td><td>On the spot</td><td>After it arrives and is checked</td></tr>
+        <tr><th scope="row">Where</th><td class="us">A public spot near you</td><td>Wherever the kiosk is</td><td>The mail</td></tr>
+        <tr><th scope="row">Questions</th><td class="us">Call or text us</td><td>Company support</td><td>Company support</td></tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 
 <!-- Areas -->
 <section class="areas" id="areas">
   <div class="wrap">
     <h2 class="h-sec reveal">Right around the corner.</h2>
-    <p class="lead reveal">Safe public meetups in these cities.</p>
+    <p class="lead reveal">Tap your city to text us and set up a meetup.</p>
     <div class="pills reveal">
-      <span>Montgomery</span><span>Troy</span><span>Prattville</span><span>Millbrook</span><span>Wetumpka</span><span>Pike Road</span><span>Auburn</span>
+      <a href="sms:+13342034233" data-city="Montgomery">Montgomery</a><a href="sms:+13342034233" data-city="Troy">Troy</a><a href="sms:+13342034233" data-city="Prattville">Prattville</a><a href="sms:+13342034233" data-city="Millbrook">Millbrook</a><a href="sms:+13342034233" data-city="Wetumpka">Wetumpka</a><a href="sms:+13342034233" data-city="Pike Road">Pike Road</a><a href="sms:+13342034233" data-city="Auburn">Auburn</a>
     </div>
     <p class="small reveal">Don't see your town? <a href="sms:+13342034233">Text us</a>. We may still be able to meet.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2 class="h-sec reveal">Good questions.</h2>
+    <div class="faq-list">
+      <details><summary>Which phones do you buy?</summary><p>iPhone 13 and newer, including Pro, Pro Max, Plus, mini, Air and Duo models.</p></details>
+      <details><summary>Do you buy cracked or broken iPhones?</summary><p>Yes. Choose Poor in the price tool for a cracked or damaged phone. We confirm the final offer when we see it.</p></details>
+      <details><summary>Can I sell a phone I'm still paying off?</summary><p>Yes. We buy financed and carrier-locked phones. Selling the phone doesn't clear your balance, so you'd still owe your carrier what's left.</p></details>
+      <details><summary>Is the online price what I'll get?</summary><p>It's an estimate. If the phone matches what you told us and passes the lock, IMEI and battery checks, the offer should match. We confirm it in person before you decide.</p></details>
+      <details><summary>How do I get paid?</summary><p>Cash, Venmo or Zelle, at the meetup, as soon as we agree.</p></details>
+      <details><summary>Where do we meet?</summary><p>At a public place in Montgomery, Troy, Prattville, Millbrook, Wetumpka, Pike Road or Auburn. We don't come to homes. Somewhere else? Text us and we'll see what we can do.</p></details>
+      <details><summary>What can't you buy?</summary><p>Phones reported lost or stolen, and phones with an iCloud or activation lock that can't be removed.</p></details>
+    </div>
   </div>
 </section>
 
@@ -547,7 +707,7 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
       <p>iPhone is a trademark of Apple Inc. Prime Mobile Tech is an independent business and is not affiliated with, endorsed by or sponsored by Apple Inc.</p>
     </div>
     <div class="foot-cols">
-      <div><h4>Sell</h4><a href="#price">Get a Price</a><a href="#how">How It Works</a><a href="#why">Why Us</a></div>
+      <div><h4>Sell</h4><a href="#price">Get a Price</a><a href="#how">How It Works</a><a href="#buy">What We Buy</a><a href="#ready">Before We Meet</a><a href="#faq">FAQ</a></div>
       <div><h4>Contact</h4><a href="tel:+13342034233">Call (334) 203-4233</a><a href="sms:+13342034233">Text Us</a><a href="mailto:info@primemobiletech.com">Email</a><a href="https://www.facebook.com/profile.php?id=61589155535331" target="_blank" rel="noopener">Facebook</a></div>
       <div><h4>Service Area</h4><span>Montgomery</span><span>Troy</span><span>Prattville &amp; Millbrook</span><span>Wetumpka &amp; Pike Road</span></div>
       <div><h4>Payment</h4><span>Cash</span><span>Venmo</span><span>Zelle</span></div>
@@ -629,7 +789,7 @@ const COLOR_BONUS = {
 function hasColor(model){ return !!COLOR_BONUS[model]; }
 
 const COND_NAMES = { new_in_box:'New in Box', new_open:'Open Box', flawless:'Flawless', good:'Good', fair:'Fair', poor:'Poor' };
-const CARRIER_NAMES = { unlocked:'Unlocked', att:'AT&T', tmobile:'T-Mobile', verizon:'Verizon', spectrum:'Spectrum', other:'Locked (other)' };
+const CARRIER_NAMES = { unlocked:'Unlocked', verizon:'Verizon', att:'AT&T', tmobile:'T-Mobile', spectrum:'Spectrum', xfinity:'Xfinity', boost:'Boost', cricket:'Cricket', tracfone:'Tracfone', straighttalk:'Straight Talk', metro:'Metro', other:'Locked (other)' };
 
 function usd(n){ return n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}); }
 
@@ -661,128 +821,172 @@ function upTo(model){
   return max + (cb.length ? Math.max(...cb) : 0);
 }
 
-// ===== "Up to" labels and hero sample =====
-function refreshLabels(){
-  document.querySelectorAll('[data-upto]').forEach(el => { el.textContent = usd(upTo(el.dataset.upto)); });
-  const m = MODELS[0];
-  if (m) {
-    document.getElementById('heroAmt').textContent = usd(upTo(m));
-    document.getElementById('heroModel').textContent = 'for your ' + m;
-  }
-  const s = quote('iPhone 17 Pro', '256GB', 'att', 'good');
-  if (s) document.querySelectorAll('[data-sample]').forEach(el => el.textContent = usd(s.price));
-}
-refreshLabels();
-
-// ===== Calculator =====
+// ===== Tap-through quote =====
+const $ = id => document.getElementById(id);
 const state = { model:'', storage:'', color:'', carrier:'', cond:'' };
-const modelEl = document.getElementById('model');
-const storageOpts = document.getElementById('storageOpts');
-const colorOpts = document.getElementById('colorOpts');
-const steps = { color: document.getElementById('stepColor'), storage: document.getElementById('stepStorage'), carrier: document.getElementById('stepCarrier'), cond: document.getElementById('stepCondition') };
+const storageOpts = $('storageOpts'), colorOpts = $('colorOpts'), carrierOpts = $('carrierOpts'), condOpts = $('condOpts');
+let current = 'model', showAll = false;
+const FIRST = 11; // tiles shown before Load more
 
-function fillModels(){
-  const keep = modelEl.value;
-  modelEl.length = 1;
-  MODELS.forEach(m => { const o = document.createElement('option'); o.value = m; o.textContent = m; modelEl.appendChild(o); });
-  modelEl.value = MODELS.includes(keep) ? keep : '';
+// iPhone Duo sits with the 18s and iPhone Air with the 17s.
+function seriesOf(m){ if (/Duo/.test(m)) return '18'; if (/Air/.test(m)) return '17'; return (m.match(/\d{2}/) || [''])[0]; }
+const HUES = { 18:['#8c4250','#4d1f2a'], 17:['#e98b4a','#a8501d'], 16:['#4f7fbf','#274a7d'], 15:['#8f9aa5','#4d5761'], 14:['#77689b','#3f3560'], 13:['#6d93ad','#335467'] };
+
+// Your own phone photos: put a file in the photos folder and list it here, for example
+//   'iPhone 17 Pro': 'photos/iphone-17-pro.jpg',
+// A model with no photo uses the drawing below.
+const MODEL_PHOTOS = {
+};
+
+// Our own drawing: back of the phone with the screen in front.
+let artCount = 0;
+function phoneArt(m){
+  const [a, b] = HUES[seriesOf(m)] || HUES[15];
+  const big = /Max|Plus/.test(m), small = /Mini/i.test(m), wide = /Duo/.test(m);
+  const h = big ? 116 : small ? 94 : 106, w = wide ? 74 : Math.round(h * .49), y = 118 - h;
+  const over = Math.round(w * .56), x = (140 - w - over) / 2, fx = x + over, n = ++artCount;
+  const lens = /Pro/.test(m) ? [[11,12],[11,27],[24,19.5]] : /Air|\d\d ?e/.test(m) ? [[12,13]] : [[11,12],[11,27]];
+  const r = w * .42, cx = fx + w / 2, cy = y + h * .6;
+  return '<svg viewBox="0 0 140 120" aria-hidden="true"><defs>'
+    + '<linearGradient id="bk' + n + '" x1="0" y1="0" x2="1" y2="1"><stop stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></linearGradient>'
+    + '<linearGradient id="sc' + n + '" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#0c1524"/><stop offset="1" stop-color="' + b + '"/></linearGradient>'
+    + '<linearGradient id="wv' + n + '" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="' + a + '" stop-opacity=".25"/></linearGradient>'
+    + '<clipPath id="cp' + n + '"><rect x="' + (fx + 3) + '" y="' + (y + 3) + '" width="' + (w - 6) + '" height="' + (h - 6) + '" rx="8"/></clipPath></defs>'
+    + '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="11" fill="url(#bk' + n + ')"/>'
+    + lens.map(([lx, ly]) => '<circle cx="' + (x + lx) + '" cy="' + (y + ly) + '" r="6" fill="#111" stroke="rgba(255,255,255,.45)" stroke-width="1.3"/><circle cx="' + (x + lx - 1.6) + '" cy="' + (y + ly - 1.6) + '" r="1.5" fill="rgba(255,255,255,.5)"/>').join('')
+    + '<rect x="' + (fx - 1.5) + '" y="' + (y - .5) + '" width="' + (w + 3) + '" height="' + (h + 1) + '" rx="12" fill="#fff"/>'
+    + '<rect x="' + fx + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="11" fill="#17181b"/>'
+    + '<g clip-path="url(#cp' + n + ')"><rect x="' + fx + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="url(#sc' + n + ')"/>'
+    + [0, 1, 2].map(i => '<path d="M' + (cx - w) + ' ' + (cy + i * r * .8) + 'q' + w / 2 + ' ' + (-r) + ' ' + w + ' 0t' + w + ' 0V130H' + (cx - w) + 'z" fill="url(#wv' + n + ')" opacity="' + (.35 + i * .15) + '"/>').join('') + '</g>'
+    + (wide ? '<path d="M' + cx + ' ' + (y + 3) + 'v' + (h - 6) + '" stroke="rgba(0,0,0,.4)" stroke-width="1.2"/>' : '') + '</svg>';
 }
-fillModels();
+function modelTile(m){
+  const photo = MODEL_PHOTOS[m];
+  return '<button type="button" class="pt" data-model="' + m + '">' + (photo ? '<img src="' + photo + '" alt="">' : phoneArt(m)) + '<b>' + m + '</b><small>Get up to ' + usd(upTo(m)) + '</small></button>';
+}
+
+function drawTiles(){
+  const words = $('search').value.toLowerCase().replace(/iphone/g, '').split(/\s+/).filter(Boolean);
+  const hits = MODELS.filter(m => words.every(w => m.toLowerCase().includes(w)));
+  const short = !words.length && !showAll && hits.length > FIRST + 1;
+  $('modelTiles').innerHTML = (short ? hits.slice(0, FIRST) : hits).map(modelTile).join('')
+    + (short ? '<button type="button" class="pt load" id="loadMore">Load more</button>' : '');
+  $('noMatch').hidden = hits.length > 0;
+}
 
 function setPressed(group, value){
   group.querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === value)));
 }
-
 function buildStorage(){
-  storageOpts.innerHTML = '';
   const sizes = state.model ? Object.keys(PRICES[state.model].unlocked) : [];
-  sizes.forEach(s => {
-    const b = document.createElement('button');
-    b.type = 'button'; b.className = 'opt center'; b.dataset.v = s;
-    b.innerHTML = '<span class="t">' + s + '</span>';
-    storageOpts.appendChild(b);
-  });
+  storageOpts.innerHTML = sizes.map(s => '<button type="button" class="opt center" data-v="' + s + '"><span class="t">' + s + '</span></button>').join('');
   if (!sizes.includes(state.storage)) state.storage = '';
-  if (sizes.length === 1) state.storage = sizes[0];
   setPressed(storageOpts, state.storage);
 }
-
 function openAvailable(){
-  if (!state.model || !state.storage) return true;
-  const status = state.carrier && state.carrier !== 'unlocked' ? 'locked' : 'unlocked';
+  const status = state.carrier === 'unlocked' ? 'unlocked' : 'locked';
   const row = ((PRICES[state.model] || {})[status] || {})[state.storage];
   return !!(row && row.new_open != null);
 }
 
+const flow = () => ['model','storage'].concat(hasColor(state.model) ? ['color'] : [], ['carrier','cond','offer']);
+const STAGE = { model:0, storage:1, color:1, carrier:1, cond:2, offer:3 };
+
 function render(){
-  const openBtn = document.querySelector('#condOpts .opt[data-v="new_open"]');
-  const openOk = openAvailable();
-  openBtn.disabled = !openOk;
-  if (!openOk && state.cond === 'new_open') { state.cond = ''; setPressed(document.getElementById('condOpts'), ''); }
-  steps.storage.classList.toggle('locked-step', !state.model);
-  const needColor = hasColor(state.model);
-  steps.color.hidden = !needColor;
-  steps.color.classList.toggle('locked-step', !state.storage);
-  const colorDone = !needColor || !!state.color;
-  steps.carrier.classList.toggle('locked-step', !state.storage || !colorDone);
-  steps.cond.classList.toggle('locked-step', !state.carrier);
-  document.getElementById('nibNote').classList.toggle('show', state.cond === 'new_in_box');
-  document.getElementById('openNote').classList.toggle('show', state.cond === 'new_open');
+  document.querySelectorAll('.panel').forEach(p => { p.hidden = p.dataset.panel !== current; });
+  [...$('track').children].forEach((li, i) => {
+    li.className = i < STAGE[current] ? 'done' : i === STAGE[current] ? 'now' : '';
+    if (i === STAGE[current]) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current');
+  });
+  $('back').hidden = current === 'model';
+  const specs = [state.storage, state.color === 'burgundy' ? 'Burgundy' : '', CARRIER_NAMES[state.carrier], COND_NAMES[state.cond]].filter(Boolean);
+  const at = flow().indexOf(current);
+  $('picked').textContent = at < 2 || current === 'offer' ? '' : state.storage;
+  $('selling').innerHTML = at < 1 || current === 'offer' ? '' : 'Sell your <b>' + state.model + '</b>';
 
-  const sumModel = document.getElementById('sumModel');
-  const sumSpecs = document.getElementById('sumSpecs');
-  const sumAmt = document.getElementById('sumAmt');
-  const sumSub = document.getElementById('sumSub');
-  const sumBonus = document.getElementById('sumBonus');
-  sumModel.textContent = state.model || 'Choose a model';
-  const specs = [state.storage, needColor && state.color === 'burgundy' ? 'Burgundy' : '', CARRIER_NAMES[state.carrier], COND_NAMES[state.cond]].filter(Boolean);
-  sumSpecs.innerHTML = specs.length ? specs.join(' · ') : '&nbsp;';
+  condOpts.querySelector('[data-v="new_open"]').disabled = !openAvailable();
+  $('flawlessBox').hidden = state.cond !== 'flawless';
+  $('nibNote').classList.toggle('show', state.cond === 'new_in_box');
+  $('openNote').classList.toggle('show', state.cond === 'new_open');
 
-  const done = state.model && state.storage && colorDone && state.carrier && state.cond;
-  let msg = "Hi! I'd like to sell my iPhone.";
-  if (done) {
-    const q = quote(state.model, state.storage, state.carrier, state.cond, state.color);
-    sumAmt.textContent = q ? usd(q.price) : '$—';
-    sumAmt.classList.toggle('muted', !q);
-    sumSub.textContent = q ? 'Estimated offer. Confirmed in person.' : 'Text us for a custom quote.';
-    const extras = [];
-    if (q && q.bonus) extras.push(usd(q.bonus) + ' T-Mobile bonus');
-    if (q && q.colorBonus) extras.push(usd(q.colorBonus) + ' Burgundy bonus');
-    sumBonus.textContent = extras.length ? 'Includes ' + extras.join(' + ') : '';
-    sumBonus.classList.toggle('show', extras.length > 0);
-    if (q) msg = "Hi! I'd like to sell my " + state.model + ' (' + specs.join(', ') + '). Your site quoted ' + usd(q.price) + '.';
-  } else {
-    sumAmt.textContent = state.model ? 'Up to ' + usd(upTo(state.model)) : '$—';
-    sumAmt.classList.add('muted');
-    sumSub.textContent = 'Pick all the options to see your offer.';
-    sumBonus.classList.remove('show');
-  }
-  sumAmt.style.fontSize = (!done && state.model) ? '40px' : '';
-  const sep = /iPhone|iPad|Mac/.test(navigator.userAgent) ? '&' : '?';
-  document.getElementById('ctaText').href = 'sms:+13342034233' + sep + 'body=' + encodeURIComponent(msg);
+  if (current !== 'offer') return;
+  const q = quote(state.model, state.storage, state.carrier, state.cond, state.color);
+  $('sumModel').textContent = state.model;
+  $('sumSpecs').textContent = specs.join(' · ');
+  $('sumAmt').textContent = q ? usd(q.price) : 'Text us';
+  $('sumAmt').classList.toggle('muted', !q);
+  $('sumSub').textContent = q ? 'We confirm it in person before you decide.' : "We'll send you a custom price for this one.";
+  const extras = [];
+  if (q && q.bonus) extras.push(usd(q.bonus) + ' T-Mobile bonus');
+  if (q && q.colorBonus) extras.push(usd(q.colorBonus) + ' Burgundy bonus');
+  $('sumBonus').textContent = extras.length ? 'Includes ' + extras.join(' + ') : '';
+  $('sumBonus').classList.toggle('show', extras.length > 0);
+  const msg = "Hi! I'd like to sell my " + state.model + ' (' + specs.join(', ') + ').' + (q ? ' Your site quoted ' + usd(q.price) + '.' : ' Can you give me a price?');
+  $('ctaText').href = 'sms:+13342034233' + smsSep + 'body=' + encodeURIComponent(msg);
 }
+const smsSep = /iPhone|iPad|Mac/.test(navigator.userAgent) ? '&' : '?';
 
-modelEl.addEventListener('change', () => { state.model = modelEl.value; if (!hasColor(state.model)) { state.color = ''; setPressed(colorOpts, ''); } buildStorage(); render(); });
-colorOpts.addEventListener('click', e => { const b = e.target.closest('.opt'); if (!b) return; state.color = b.dataset.v; setPressed(colorOpts, state.color); render(); });
-storageOpts.addEventListener('click', e => { const b = e.target.closest('.opt'); if (!b) return; state.storage = b.dataset.v; setPressed(storageOpts, state.storage); render(); });
-document.getElementById('carrierOpts').addEventListener('click', e => { const b = e.target.closest('.opt'); if (!b) return; state.carrier = b.dataset.v; setPressed(e.currentTarget, state.carrier); render(); });
-document.getElementById('condOpts').addEventListener('click', e => {
-  const b = e.target.closest('.opt'); if (!b) return;
-  state.cond = b.dataset.v; setPressed(e.currentTarget, state.cond); render();
-  // On phones the summary sits below the steps, so bring the offer into view.
-  if (window.innerWidth <= 1000 && state.model && state.storage && state.carrier && (!hasColor(state.model) || state.color)) {
-    document.querySelector('.summary').scrollIntoView({ behavior: 'smooth', block: 'center' });
-  }
+function go(panel){
+  current = panel; render();
+  const wiz = $('wiz'), top = wiz.getBoundingClientRect().top;
+  if (top < 48 || top > innerHeight * .6) wiz.scrollIntoView({ block: 'start' });
+  const h = document.querySelector('.panel:not([hidden]) [tabindex="-1"]');
+  if (h) h.focus({ preventScroll: true });
+}
+const next = () => go(flow()[flow().indexOf(current) + 1]);
+
+function pickModel(m){
+  state.model = m; state.color = ''; setPressed(colorOpts, '');
+  $('search').value = ''; drawTiles(); buildStorage(); go('storage');
+}
+$('search').addEventListener('input', drawTiles);
+$('wiz').addEventListener('click', e => {
+  const p = e.target.closest('.pt'); if (!p) return;
+  if (p.dataset.model) return pickModel(p.dataset.model);
+  showAll = true; drawTiles(); // Load more
+  const n = $('modelTiles').children[FIRST]; if (n) n.focus({ preventScroll: true });
+});
+[[storageOpts,'storage'],[colorOpts,'color'],[carrierOpts,'carrier']].forEach(([el, key]) => el.addEventListener('click', e => {
+  const b = e.target.closest('.opt'); if (!b || b.disabled) return;
+  state[key] = b.dataset.v; setPressed(el, state[key]); next();
+}));
+// Flawless shows its checklist first. Every other condition goes straight to the price.
+function pickCond(v){
+  state.cond = v; setPressed(condOpts, v);
+  if (v !== 'flawless') return next();
+  render();
+  $('flawlessBox').focus({ preventScroll: true });
+  $('flawlessBox').scrollIntoView({ block: 'nearest' });
+}
+condOpts.addEventListener('click', e => { const b = e.target.closest('.opt'); if (b && !b.disabled) pickCond(b.dataset.v); });
+$('flawlessYes').addEventListener('click', next);
+$('flawlessNo').addEventListener('click', () => pickCond('good'));
+$('back').addEventListener('click', () => go(flow()[Math.max(0, flow().indexOf(current) - 1)]));
+$('again').addEventListener('click', () => {
+  Object.keys(state).forEach(k => state[k] = ''); [colorOpts, carrierOpts, condOpts].forEach(g => setPressed(g, ''));
+  showAll = false; drawTiles(); go('model');
 });
 
-// Tiles that preselect a model or condition
-document.querySelectorAll('[data-pick]').forEach(a => a.addEventListener('click', () => {
-  state.model = a.dataset.pick; modelEl.value = state.model; if (!hasColor(state.model)) { state.color = ''; setPressed(colorOpts, ''); } buildStorage(); render();
-}));
-document.querySelectorAll('[data-cond]').forEach(a => a.addEventListener('click', () => {
-  state.cond = a.dataset.cond; setPressed(document.getElementById('condOpts'), state.cond); render();
-}));
+// Carrier logos: put a file in the logos folder and list it here, for example
+//   verizon: 'logos/verizon.svg',
+// A carrier with no file, or a file that won't load, shows its name instead.
+const CARRIER_LOGOS = {
+};
+Object.entries(CARRIER_LOGOS).forEach(([key, src]) => {
+  const label = carrierOpts.querySelector('[data-v="' + key + '"] .t');
+  if (!label) return;
+  const img = new Image();
+  img.alt = label.textContent; img.className = 'carrier-logo';
+  img.onload = () => label.replaceChildren(img);
+  img.src = src;
+});
 
+// City buttons open a text with the city filled in
+document.querySelectorAll('[data-city]').forEach(a => {
+  a.href = 'sms:+13342034233' + smsSep + 'body=' + encodeURIComponent("Hi! I'd like to sell my iPhone and meet in " + a.dataset.city + '.');
+});
+
+drawTiles();
 render();
 
 // ===== Live prices that follow Mercury's price sheet =====
@@ -866,7 +1070,7 @@ async function loadLivePrices(){
         }
       }
     }
-    refreshLabels();
+    drawTiles();
     if (state.model) buildStorage();
     render();
     document.documentElement.dataset.prices = 'live';
