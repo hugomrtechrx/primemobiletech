@@ -498,7 +498,7 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
       </div>
       <div class="panel" data-panel="color" hidden>
         <h3 tabindex="-1">What color is it?</h3>
-        <p class="hint">Burgundy pays more.</p>
+        <p class="hint" id="colorHint">Burgundy pays more.</p>
         <div class="opts cols-2" id="colorOpts" role="group" aria-label="Color">
           <button type="button" class="opt center" data-v="burgundy"><span class="t">Burgundy</span><span class="d" id="colorBonusTxt">+$40</span></button>
           <button type="button" class="opt center" data-v="other"><span class="t">Any other color</span></button>
@@ -791,6 +791,11 @@ const COLOR_BONUS = {
   'iPhone 18 Pro':     { burgundy: 40 },
   'iPhone 18 Pro Max': { burgundy: 40 }
 };
+// Set price for one exact phone in one color. Replaces the color bonus and still moves with Mercury.
+const COLOR_PRICE = {
+  'iPhone 18 Pro Max|256GB|unlocked|new_in_box|burgundy': 1020
+};
+function hasColorPrice(model, storage){ return Object.keys(COLOR_PRICE).some(k => k.startsWith(model + '|' + storage + '|')); }
 function hasColor(model){ return !!COLOR_BONUS[model]; }
 
 const COND_NAMES = { new_in_box:'New in Box', new_open:'Open Box', flawless:'Flawless', good:'Good', fair:'Fair', poor:'Poor' };
@@ -814,6 +819,8 @@ function quote(model, storage, carrier, cond, color){
   let bonus = 0;
   if (carrier === 'tmobile') { bonus = tmoBonus(model, storage, cond); p += bonus; }
   const colorBonus = ((COLOR_BONUS[model] || {})[color]) || 0;
+  const set = COLOR_PRICE[[model, storage, status, cond, color].join('|')];
+  if (set) return { price: Math.max(MIN_OFFER, set + row[cond] - OUR_BASE[model][status][storage][cond]), bonus: 0, colorBonus: 0 };
   p += colorBonus;
   return { price: Math.max(MIN_OFFER, p), bonus, colorBonus };
 }
@@ -913,6 +920,10 @@ function render(){
   $('flawlessBox').hidden = state.cond !== 'flawless';
   $('nibNote').classList.toggle('show', state.cond === 'new_in_box');
   $('openNote').classList.toggle('show', state.cond === 'new_open');
+
+  const ownPrice = hasColorPrice(state.model, state.storage);
+  $('colorHint').textContent = ownPrice ? 'Some colors have their own price.' : 'Burgundy pays more.';
+  $('colorBonusTxt').style.display = ownPrice ? 'none' : '';
 
   if (current !== 'offer') return;
   const q = quote(state.model, state.storage, state.carrier, state.cond, state.color);
