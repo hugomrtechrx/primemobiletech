@@ -67,13 +67,17 @@ button{font-family:inherit}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;background:#0b0d12 url(hero-poster.jpg) center/cover no-repeat;color:#fff;padding:60px 0 0;text-align:center;overflow:hidden;isolation:isolate}
-.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:0;transition:opacity .6s;pointer-events:none}
+.hero-bg.on{opacity:1}
+.hero-bg::-webkit-media-controls,.hero-bg::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
+.hero-still{position:absolute;inset:0;z-index:-3;background:url(hero-poster.jpg) center/cover no-repeat;animation:drift 24s ease-in-out infinite alternate;will-change:transform}
+@keyframes drift{from{transform:scale(1.04)}to{transform:scale(1.2) translate(-3%,-2%)}}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.35) 45%,rgba(0,0,0,.6) 100%)}
 .hero .eyebrow{color:rgba(255,255,255,.85)}
 .hero .h-hero{margin-top:6px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .hero .sub{margin-top:8px;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.4)}
 .hero .more{color:#fff}
-@media (prefers-reduced-motion:reduce){.hero-bg{display:none}}
+@media (prefers-reduced-motion:reduce){.hero-bg{display:none}.hero-still{animation:none}}
 .stage{position:relative;height:440px;margin-top:46px;display:flex;justify-content:center;align-items:flex-end}
 .device{position:relative;width:250px;height:420px;border-radius:46px 46px 0 0;background:linear-gradient(145deg,#3a3a3c,#1c1c1e 40%,#2c2c2e);padding:11px 11px 0;box-shadow:0 30px 80px -20px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(255,255,255,.12)}
 .screen{height:100%;border-radius:36px 36px 0 0;overflow:hidden;position:relative;background:radial-gradient(120% 70% at 20% 0%,#2a6df4 0%,#123a8a 45%,#060b1a 100%);color:#fff;display:flex;flex-direction:column;align-items:center;padding-top:40px}
@@ -456,7 +460,8 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
 
 <!-- Hero -->
 <section class="hero">
-  <video class="hero-bg" autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg" aria-hidden="true">
+  <div class="hero-still" aria-hidden="true"></div>
+  <video class="hero-bg" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto" aria-hidden="true" tabindex="-1">
     <source src="hero.mp4" type="video/mp4">
   </video>
   <div class="wrap">
@@ -1077,6 +1082,23 @@ async function loadLivePrices(){
   } catch (e) { /* keep backup prices */ }
 }
 loadLivePrices();
+
+// ===== Drone video =====
+// Phones in Low Power Mode block videos that start by themselves. Until the video really
+// plays, visitors see the photo slowly moving. The first tap tries the video again.
+(function(){
+  const v = document.querySelector('.hero-bg');
+  if (!v || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  v.muted = true; v.defaultMuted = true;
+  const show = () => { if (!v.paused && v.currentTime > 0) v.classList.add('on'); };
+  v.addEventListener('timeupdate', show);
+  const start = () => { if (v.paused) { const p = v.play(); if (p) p.catch(() => {}); } };
+  start();
+  v.addEventListener('canplay', start, { once: true });
+  ['touchend', 'click'].forEach(e => document.addEventListener(e, start, { passive: true }));
+  window.addEventListener('pageshow', start);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) start(); });
+})();
 
 // ===== Nav menu =====
 const nav = document.getElementById('nav');
