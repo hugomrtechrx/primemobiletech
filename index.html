@@ -68,6 +68,11 @@ button{font-family:inherit}
 /* ---------- Hero ---------- */
 .hero{position:relative;background:radial-gradient(90% 120% at 50% 0%,#1d4f91 0%,#0f2a52 48%,#0a1527 100%);color:#fff;padding:60px 0 0;text-align:center;overflow:hidden;isolation:isolate}
 .hero .eyebrow{color:rgba(255,255,255,.85)}
+/* New Year theme: remove this block, the canvas + .ny-badge in the hero, and the "New Year fireworks" script to end it */
+.hero{background:radial-gradient(90% 110% at 50% 100%,#23407c 0%,#101c44 45%,#060a1c 100%)}
+#nyCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.ny-badge{margin:0 0 20px;font-size:clamp(22px,3.4vw,36px);font-weight:700;letter-spacing:-.01em;line-height:1.15;color:#ffd978;text-shadow:0 0 26px rgba(255,196,74,.5)}
+.hero .grad{background:linear-gradient(90deg,#ffd36b,#fff3cf 50%,#ffc14a);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .h-hero{margin-top:6px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .hero .sub{margin-top:8px;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.4)}
 .hero .more{color:#fff}
@@ -453,7 +458,9 @@ footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.35;l
 
 <!-- Hero -->
 <section class="hero">
+  <canvas id="nyCanvas" aria-hidden="true"></canvas>
   <div class="wrap">
+    <p class="ny-badge">Happy New Year 2027</p>
     <p class="eyebrow"><span class="nw">Montgomery&nbsp;·</span> <span class="nw">Troy&nbsp;·</span> <span class="nw">Prattville&nbsp;·</span> <span class="nw">Wetumpka&nbsp;·</span> <span class="nw">Pike Road&nbsp;·</span> <span class="nw">Millbrook</span></p>
     <h1 class="h-hero">Sell your iPhone.<br><span class="grad">Get paid today.</span></h1>
     <p class="sub">Get a price in under a minute. Meet us at a public spot nearby. Leave with your money.</p>
@@ -1070,6 +1077,75 @@ async function loadLivePrices(){
   } catch (e) { /* keep backup prices */ }
 }
 loadLivePrices();
+
+// ===== New Year fireworks =====
+(function(){
+  const c = document.getElementById('nyCanvas'); if (!c) return;
+  const x = c.getContext('2d'), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const COLORS = ['#ffd36b','#ffe9ad','#ffb43a','#8fc4ff','#ffffff','#f6a5c0'];
+  let W = 0, H = 0, rockets = [], sparks = [], dust = [], next = 0, last = 0, seen = true, raf = 0;
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  function size(){
+    const r = c.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
+    if (!r.width || (r.width === W && r.height === H)) return;
+    W = r.width; H = r.height; c.width = W * d; c.height = H * d; x.setTransform(d, 0, 0, d, 0, 0);
+    dust = Array.from({ length: Math.round(W / 22) }, () => ({ x: rnd(0, W), y: rnd(0, H), v: rnd(8, 22), r: rnd(.6, 1.7), p: rnd(0, 6.3) }));
+    if (still) poster();
+  }
+  // Bursts stay to the sides so the words stay easy to read.
+  function spot(){
+    const side = Math.random() < .5 ? rnd(.04, .24) : rnd(.76, .96);
+    if (W < 700) return [W * side, H * (Math.random() < .4 ? rnd(.02, .1) : rnd(.6, .92))];
+    return [W * side, H * rnd(.12, .62)];
+  }
+  function burst(px, py){
+    const col = COLORS[Math.random() * COLORS.length | 0], n = W < 600 ? 60 : 110, power = Math.max(150, Math.min(W, 1200) * rnd(.19, .29)), ring = Math.random() < .3;
+    for (let i = 0; i < n; i++) {
+      const a = i / n * 6.283 + rnd(-.05, .05), v = power * (ring ? rnd(.92, 1) : Math.sqrt(rnd(.05, 1)));
+      sparks.push({ x: px, y: py, vx: Math.cos(a) * v, vy: Math.sin(a) * v, t: 0, life: rnd(1.3, 2.3), col: Math.random() < .2 ? '#fff6dc' : col, r: rnd(1, 2) });
+    }
+  }
+  function launch(){ const [tx, ty] = spot(); rockets.push({ x: tx + rnd(-30, 30), y: H + 8, tx, ty, t: 0, d: rnd(.8, 1.15) }); }
+  function step(dt, now){
+    x.globalCompositeOperation = 'source-over'; x.clearRect(0, 0, W, H);
+    x.globalCompositeOperation = 'lighter'; x.lineCap = 'round';
+    for (const p of dust) {
+      p.y += p.v * dt; if (p.y > H) { p.y = -4; p.x = rnd(0, W); }
+      x.globalAlpha = .12 + .16 * Math.abs(Math.sin(now / 900 + p.p)); x.fillStyle = '#ffd978'; x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.3); x.fill();
+    }
+    rockets = rockets.filter(r => {
+      r.t += dt / r.d; const e = 1 - Math.pow(1 - Math.min(r.t, 1), 2), px = r.x + (r.tx - r.x) * e, py = H + (r.ty - H) * e;
+      const tail = 46 * (1 - Math.min(r.t, 1)) + 8, g = x.createLinearGradient(px, py, px, py + tail);
+      g.addColorStop(0, '#fff3cf'); g.addColorStop(1, 'rgba(255,180,58,0)');
+      x.globalAlpha = .9; x.strokeStyle = g; x.lineWidth = 2.4; x.beginPath(); x.moveTo(px, py); x.lineTo(px, py + tail); x.stroke();
+      if (r.t >= 1) { burst(r.tx, r.ty); return false; } return true;
+    });
+    sparks = sparks.filter(p => {
+      p.t += dt; if (p.t > p.life) return false;
+      const drag = Math.exp(-1.9 * dt); p.vx *= drag; p.vy = p.vy * drag + 42 * dt;
+      p.x += p.vx * dt; p.y += p.vy * dt;
+      const k = Math.min(.3, p.t * .8), a = 1 - p.t / p.life;
+      x.globalAlpha = a * .45; x.strokeStyle = p.col; x.lineWidth = p.r; x.beginPath(); x.moveTo(p.x - p.vx * k, p.y - p.vy * k); x.lineTo(p.x, p.y); x.stroke();
+      x.globalAlpha = Math.min(1, a * 1.5); x.fillStyle = p.col; x.beginPath(); x.arc(p.x, p.y, p.r * .95, 0, 6.3); x.fill(); return true;
+    });
+    x.globalAlpha = 1;
+  }
+  function poster(){ // one calm picture for people who turn motion off
+    x.clearRect(0, 0, W, H); rockets = []; sparks = [];
+    burst(W * .14, H * .3); burst(W * .87, H * .24); burst(W * .9, H * .66);
+    for (let i = 0; i < 40; i++) { step(.02, i * 20); }
+  }
+  function frame(now){
+    raf = 0; if (!seen || document.hidden) return;
+    const dt = Math.min((now - last) / 1000, .05); last = now; size();
+    if (now > next) { launch(); if (Math.random() < .35) launch(); next = now + rnd(600, 1300); }
+    step(dt, now); raf = requestAnimationFrame(frame);
+  }
+  const run = () => { if (!still && !raf && seen && !document.hidden) { last = performance.now(); raf = requestAnimationFrame(frame); } };
+  size(); addEventListener('resize', size);
+  if ('IntersectionObserver' in window) new IntersectionObserver(e => { seen = e[0].isIntersecting; run(); }).observe(c);
+  document.addEventListener('visibilitychange', run); run();
+})();
 
 // ===== Nav menu =====
 const nav = document.getElementById('nav');
